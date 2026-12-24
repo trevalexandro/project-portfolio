@@ -12,6 +12,12 @@ interface KeyProject {
 const getTableRows = ():JSX.Element[] => {
     const tableRows:KeyProject[] = [
         {
+            project: 'Paid Display',
+            role: 'Tech Lead',
+            businessCase: 'Traffic images & videos for hotel advertising using Google CM360/DV360 platforms',
+            technologiesUsed: 'SQL Server, ASP.NET Web API, .NET Worker Service, Datadog, AWS, Claude, GitHub Workflows'
+        },
+        {
             project: 'DEWM',
             role: 'Senior Consultant',
             businessCase: 'Rewrite of the UI for the DEWM organization to consolidate codebases',
@@ -34,12 +40,6 @@ const getTableRows = ():JSX.Element[] => {
             role: 'Tech Lead',
             businessCase: 'Create an e-commerce experience offering non-fuel products to fuel customers',
             technologiesUsed: 'Postgres, SQL Server, Go, .NET Core, React, Datadog, Azure, ADO'
-        },
-        {
-            project: 'Gold',
-            role: 'Senior Software Engineer',
-            businessCase: 'Maintain tire purchasing app for fuel customers',
-            technologiesUsed: 'SQL Server, ASP.NET MVC, Datadog, Azure, ADO'
         }
     ];
 
